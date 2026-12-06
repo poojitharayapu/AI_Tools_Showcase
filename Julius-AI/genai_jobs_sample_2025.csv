@@ -1,0 +1,201 @@
+Job_ID,Job_Title,City,Experience_Years,Salary_LPA,Key_Skill,Work_Mode,Posted_Month
+1,Data Analyst,Pune,3,9.3,Prompt Engineering,Remote,Mar
+2,Gen AI Engineer,Remote,1,7.6,Python,Hybrid,Oct
+3,Gen AI Engineer,Mumbai,4,13.5,RAG,Hybrid,Apr
+4,Prompt Engineer,Chennai,1,5.2,Hugging Face,Hybrid,Jul
+5,AI Developer,Mumbai,5,13.5,Hugging Face,Hybrid,Dec
+6,AI Developer,Remote,1,6.5,Hugging Face,Onsite,Jan
+7,AI Developer,Remote,0,4.8,LangChain,Remote,Dec
+8,Data Analyst,Hyderabad,3,9.0,LangChain,Hybrid,Mar
+9,Data Analyst,Remote,0,2.5,Prompt Engineering,Remote,Mar
+10,Prompt Engineer,Pune,2,8.1,Prompt Engineering,Hybrid,Feb
+11,AI Developer,Hyderabad,1,6.9,Hugging Face,Remote,Nov
+12,Prompt Engineer,Chennai,3,11.5,Python,Onsite,Jul
+13,Prompt Engineer,Mumbai,3,9.1,LangChain,Hybrid,Aug
+14,Gen AI Engineer,Pune,0,7.1,RAG,Onsite,Feb
+15,ML Engineer,Pune,4,13.1,SQL,Hybrid,Aug
+16,AI Developer,Pune,3,10.6,Prompt Engineering,Remote,Feb
+17,AI Developer,Bangalore,2,7.9,LangChain,Remote,Feb
+18,AI Developer,Bangalore,5,12.4,Prompt Engineering,Onsite,Apr
+19,AI Developer,Pune,5,13.4,Python,Remote,Nov
+20,AI Developer,Remote,5,13.6,Hugging Face,Onsite,Feb
+21,AI Developer,Hyderabad,1,6.3,Hugging Face,Onsite,Mar
+22,ML Engineer,Pune,5,14.8,Hugging Face,Onsite,May
+23,Data Analyst,Mumbai,2,8.5,Python,Remote,Nov
+24,AI Developer,Chennai,2,8.2,RAG,Hybrid,Oct
+25,Gen AI Engineer,Mumbai,0,5.5,Python,Remote,Feb
+26,AI Developer,Mumbai,5,13.6,LangChain,Onsite,Jul
+27,AI Developer,Bangalore,5,13.0,Hugging Face,Onsite,Sep
+28,Data Analyst,Pune,2,6.9,Prompt Engineering,Remote,Nov
+29,Data Analyst,Hyderabad,0,2.5,Python,Hybrid,Oct
+30,Prompt Engineer,Remote,4,12.0,LangChain,Remote,Oct
+31,Data Analyst,Chennai,0,3.6,Prompt Engineering,Remote,Jul
+32,Gen AI Engineer,Hyderabad,4,12.8,RAG,Remote,May
+33,Gen AI Engineer,Hyderabad,1,6.7,SQL,Remote,Jul
+34,Data Analyst,Bangalore,2,7.3,SQL,Onsite,Jun
+35,ML Engineer,Remote,5,14.9,Hugging Face,Remote,Nov
+36,Prompt Engineer,Mumbai,4,13.0,LangChain,Remote,Nov
+37,ML Engineer,Bangalore,2,8.8,Python,Onsite,Jun
+38,Gen AI Engineer,Mumbai,3,13.6,RAG,Remote,Oct
+39,Prompt Engineer,Bangalore,4,11.0,Hugging Face,Remote,Dec
+40,ML Engineer,Mumbai,1,7.4,RAG,Onsite,Jan
+41,AI Developer,Mumbai,1,6.0,SQL,Hybrid,Feb
+42,Prompt Engineer,Hyderabad,3,11.6,Hugging Face,Hybrid,Aug
+43,ML Engineer,Mumbai,1,5.7,LangChain,Onsite,Aug
+44,AI Developer,Mumbai,3,9.5,Python,Remote,May
+45,Gen AI Engineer,Remote,4,12.9,Prompt Engineering,Remote,Feb
+46,Data Analyst,Mumbai,5,12.9,SQL,Remote,Jul
+47,Data Analyst,Hyderabad,5,13.3,Python,Hybrid,Jan
+48,ML Engineer,Remote,1,9.2,RAG,Remote,Jul
+49,ML Engineer,Bangalore,0,4.3,Python,Onsite,Sep
+50,Gen AI Engineer,Pune,0,7.7,SQL,Remote,Jul
+51,Prompt Engineer,Hyderabad,4,11.2,Hugging Face,Onsite,Mar
+52,Prompt Engineer,Hyderabad,3,10.5,Prompt Engineering,Hybrid,Dec
+53,Data Analyst,Pune,5,11.1,LangChain,Remote,Apr
+54,Gen AI Engineer,Bangalore,0,7.0,Prompt Engineering,Onsite,Apr
+55,Prompt Engineer,Hyderabad,5,13.8,Python,Remote,Oct
+56,Prompt Engineer,Pune,5,12.5,Hugging Face,Hybrid,Aug
+57,ML Engineer,Chennai,3,9.4,Hugging Face,Onsite,Aug
+58,Data Analyst,Chennai,4,9.5,RAG,Onsite,Sep
+59,ML Engineer,Bangalore,5,15.2,Python,Hybrid,Jan
+60,AI Developer,Bangalore,3,12.8,Hugging Face,Hybrid,Dec
+61,Data Analyst,Remote,2,7.1,LangChain,Remote,Aug
+62,AI Developer,Remote,0,4.9,Python,Onsite,Aug
+63,Prompt Engineer,Hyderabad,4,11.7,LangChain,Hybrid,Jul
+64,ML Engineer,Remote,1,3.9,LangChain,Hybrid,Jan
+65,ML Engineer,Remote,4,11.8,RAG,Onsite,Jan
+66,Gen AI Engineer,Pune,4,14.3,Python,Remote,Feb
+67,Prompt Engineer,Mumbai,0,5.2,RAG,Remote,Apr
+68,Prompt Engineer,Remote,4,10.9,RAG,Onsite,Jun
+69,Gen AI Engineer,Hyderabad,5,16.0,Prompt Engineering,Hybrid,Feb
+70,Prompt Engineer,Pune,4,11.1,Prompt Engineering,Remote,Sep
+71,ML Engineer,Hyderabad,2,9.9,Hugging Face,Remote,Oct
+72,Data Analyst,Mumbai,1,5.0,Hugging Face,Onsite,Sep
+73,Prompt Engineer,Remote,5,13.5,RAG,Onsite,Oct
+74,AI Developer,Chennai,3,8.2,SQL,Hybrid,Dec
+75,Prompt Engineer,Pune,5,14.3,LangChain,Onsite,Aug
+76,Gen AI Engineer,Pune,1,8.6,Prompt Engineering,Onsite,Sep
+77,ML Engineer,Chennai,2,9.5,LangChain,Hybrid,Jan
+78,ML Engineer,Bangalore,5,15.6,LangChain,Remote,Jul
+79,Gen AI Engineer,Bangalore,4,14.1,Prompt Engineering,Onsite,Dec
+80,ML Engineer,Bangalore,2,9.3,Prompt Engineering,Remote,Dec
+81,Gen AI Engineer,Remote,0,6.0,Prompt Engineering,Hybrid,Dec
+82,ML Engineer,Mumbai,0,4.4,SQL,Onsite,Feb
+83,Gen AI Engineer,Remote,1,8.1,LangChain,Remote,Oct
+84,Data Analyst,Mumbai,1,5.9,RAG,Remote,Oct
+85,Gen AI Engineer,Bangalore,0,5.7,Python,Onsite,Apr
+86,ML Engineer,Hyderabad,1,9.3,LangChain,Remote,Jan
+87,Data Analyst,Hyderabad,5,12.8,SQL,Hybrid,Mar
+88,Gen AI Engineer,Pune,2,9.9,Python,Hybrid,Jan
+89,Data Analyst,Hyderabad,3,10.7,RAG,Hybrid,Nov
+90,Prompt Engineer,Bangalore,2,7.5,Prompt Engineering,Remote,Apr
+91,ML Engineer,Mumbai,3,11.8,Hugging Face,Remote,Aug
+92,AI Developer,Remote,3,10.3,Prompt Engineering,Onsite,Nov
+93,ML Engineer,Chennai,1,7.9,Python,Hybrid,Dec
+94,Data Analyst,Mumbai,5,10.8,SQL,Remote,Mar
+95,Prompt Engineer,Pune,3,7.8,SQL,Remote,Jan
+96,Prompt Engineer,Remote,1,9.0,Python,Hybrid,Mar
+97,Data Analyst,Bangalore,2,7.0,Prompt Engineering,Remote,Oct
+98,Data Analyst,Hyderabad,4,9.3,SQL,Remote,Sep
+99,Data Analyst,Hyderabad,4,10.1,RAG,Onsite,Oct
+100,Prompt Engineer,Remote,0,4.1,Hugging Face,Remote,Apr
+101,Data Analyst,Hyderabad,5,12.3,Hugging Face,Onsite,Feb
+102,Gen AI Engineer,Chennai,5,15.1,Prompt Engineering,Onsite,Apr
+103,AI Developer,Mumbai,4,13.4,Hugging Face,Remote,Dec
+104,ML Engineer,Bangalore,2,10.6,Prompt Engineering,Onsite,Nov
+105,Prompt Engineer,Chennai,2,8.8,RAG,Onsite,Jul
+106,AI Developer,Mumbai,4,10.8,Prompt Engineering,Remote,Jan
+107,Prompt Engineer,Chennai,5,12.7,LangChain,Onsite,Sep
+108,AI Developer,Remote,3,11.6,Python,Remote,Jul
+109,AI Developer,Pune,3,9.1,Python,Remote,Jun
+110,Gen AI Engineer,Mumbai,3,11.8,Python,Remote,Aug
+111,ML Engineer,Hyderabad,1,6.3,SQL,Hybrid,Mar
+112,Prompt Engineer,Remote,2,8.1,Prompt Engineering,Onsite,Jul
+113,AI Developer,Mumbai,4,11.6,Hugging Face,Onsite,Oct
+114,ML Engineer,Chennai,4,12.9,LangChain,Onsite,Jul
+115,ML Engineer,Remote,2,10.3,LangChain,Hybrid,Jun
+116,Gen AI Engineer,Bangalore,4,14.3,LangChain,Onsite,Oct
+117,Data Analyst,Bangalore,2,5.0,Prompt Engineering,Remote,Jun
+118,Prompt Engineer,Remote,4,11.6,SQL,Onsite,Jul
+119,AI Developer,Mumbai,3,9.5,Prompt Engineering,Onsite,Aug
+120,ML Engineer,Chennai,2,8.7,RAG,Hybrid,Apr
+121,ML Engineer,Hyderabad,2,8.4,LangChain,Remote,May
+122,ML Engineer,Hyderabad,3,11.0,SQL,Remote,May
+123,ML Engineer,Hyderabad,1,7.9,LangChain,Remote,Sep
+124,Gen AI Engineer,Bangalore,0,5.8,RAG,Remote,Jun
+125,ML Engineer,Bangalore,4,12.0,LangChain,Remote,Oct
+126,Prompt Engineer,Pune,2,4.7,Hugging Face,Onsite,Mar
+127,AI Developer,Mumbai,1,5.5,Prompt Engineering,Hybrid,Jan
+128,Gen AI Engineer,Chennai,4,15.9,LangChain,Onsite,Jan
+129,Gen AI Engineer,Chennai,4,11.9,Hugging Face,Hybrid,May
+130,ML Engineer,Hyderabad,3,11.3,LangChain,Onsite,Jul
+131,Data Analyst,Bangalore,3,10.4,SQL,Hybrid,Apr
+132,Data Analyst,Chennai,1,5.2,Python,Hybrid,Jun
+133,Data Analyst,Mumbai,4,9.4,RAG,Onsite,Feb
+134,Gen AI Engineer,Chennai,1,8.6,LangChain,Remote,Dec
+135,ML Engineer,Mumbai,3,10.7,Prompt Engineering,Hybrid,Oct
+136,Gen AI Engineer,Remote,2,10.7,LangChain,Onsite,Jun
+137,Gen AI Engineer,Hyderabad,0,4.5,Hugging Face,Hybrid,Feb
+138,Data Analyst,Remote,0,3.0,RAG,Remote,Dec
+139,ML Engineer,Chennai,0,5.3,Python,Remote,Jun
+140,Data Analyst,Bangalore,0,3.7,RAG,Remote,Oct
+141,AI Developer,Bangalore,1,4.8,LangChain,Remote,Jun
+142,AI Developer,Pune,4,12.7,SQL,Onsite,Nov
+143,AI Developer,Bangalore,4,12.7,Hugging Face,Remote,Aug
+144,ML Engineer,Bangalore,4,14.6,SQL,Onsite,Nov
+145,Gen AI Engineer,Hyderabad,0,8.1,Python,Remote,Oct
+146,Prompt Engineer,Chennai,5,11.7,Hugging Face,Remote,Aug
+147,Prompt Engineer,Hyderabad,4,11.3,SQL,Remote,Aug
+148,Prompt Engineer,Hyderabad,2,8.0,Python,Hybrid,Sep
+149,ML Engineer,Mumbai,4,13.7,SQL,Remote,Oct
+150,Gen AI Engineer,Chennai,2,9.7,Python,Hybrid,Mar
+151,ML Engineer,Pune,1,9.1,SQL,Onsite,Apr
+152,AI Developer,Chennai,5,12.8,SQL,Onsite,May
+153,ML Engineer,Remote,0,6.4,RAG,Onsite,Feb
+154,Gen AI Engineer,Mumbai,4,13.2,RAG,Onsite,Apr
+155,Prompt Engineer,Mumbai,5,14.0,Prompt Engineering,Hybrid,Feb
+156,ML Engineer,Remote,4,9.9,Hugging Face,Hybrid,Jan
+157,AI Developer,Pune,3,12.4,Python,Onsite,Apr
+158,Prompt Engineer,Remote,4,12.6,RAG,Hybrid,Aug
+159,ML Engineer,Remote,2,11.9,RAG,Remote,Oct
+160,Data Analyst,Hyderabad,3,10.5,LangChain,Hybrid,Sep
+161,Gen AI Engineer,Bangalore,4,14.0,Python,Onsite,Dec
+162,AI Developer,Remote,4,10.4,Prompt Engineering,Hybrid,Apr
+163,Data Analyst,Chennai,2,5.3,LangChain,Hybrid,Apr
+164,Prompt Engineer,Remote,1,5.7,RAG,Hybrid,Apr
+165,Gen AI Engineer,Mumbai,1,7.7,LangChain,Hybrid,Mar
+166,ML Engineer,Pune,4,14.0,RAG,Onsite,Jul
+167,AI Developer,Chennai,3,10.0,Python,Remote,Nov
+168,Data Analyst,Chennai,2,6.3,Python,Remote,Aug
+169,AI Developer,Bangalore,5,16.4,Python,Hybrid,Jul
+170,ML Engineer,Mumbai,2,9.5,Python,Hybrid,Apr
+171,ML Engineer,Remote,4,12.2,LangChain,Remote,Dec
+172,Data Analyst,Mumbai,1,4.4,LangChain,Onsite,Feb
+173,Gen AI Engineer,Hyderabad,0,6.6,SQL,Hybrid,Jul
+174,AI Developer,Pune,3,9.2,Hugging Face,Remote,Oct
+175,Prompt Engineer,Remote,3,9.5,Hugging Face,Hybrid,Mar
+176,AI Developer,Hyderabad,3,9.2,Python,Hybrid,Aug
+177,Data Analyst,Mumbai,4,10.6,Hugging Face,Remote,Sep
+178,ML Engineer,Mumbai,2,9.2,LangChain,Remote,Jul
+179,AI Developer,Bangalore,4,11.6,Python,Remote,Oct
+180,Prompt Engineer,Chennai,5,14.3,RAG,Remote,Mar
+181,Prompt Engineer,Mumbai,5,13.3,Python,Hybrid,Apr
+182,Prompt Engineer,Chennai,1,4.3,SQL,Remote,Jan
+183,Prompt Engineer,Remote,1,5.6,Hugging Face,Hybrid,Sep
+184,AI Developer,Remote,2,8.9,LangChain,Hybrid,Dec
+185,Prompt Engineer,Chennai,4,9.5,Prompt Engineering,Onsite,Apr
+186,Data Analyst,Chennai,4,10.8,SQL,Hybrid,Feb
+187,AI Developer,Hyderabad,2,9.0,Hugging Face,Hybrid,Feb
+188,AI Developer,Remote,0,4.4,Python,Remote,Mar
+189,Data Analyst,Hyderabad,0,5.7,LangChain,Hybrid,Aug
+190,Prompt Engineer,Hyderabad,1,5.5,RAG,Remote,Oct
+191,Prompt Engineer,Chennai,1,6.0,Prompt Engineering,Remote,May
+192,ML Engineer,Chennai,5,13.7,RAG,Onsite,Sep
+193,AI Developer,Remote,1,6.5,LangChain,Onsite,Aug
+194,Prompt Engineer,Chennai,5,13.3,Prompt Engineering,Remote,Jun
+195,Data Analyst,Hyderabad,0,5.4,Prompt Engineering,Onsite,Feb
+196,Gen AI Engineer,Mumbai,5,17.8,Python,Remote,Apr
+197,Gen AI Engineer,Chennai,5,16.8,SQL,Hybrid,Aug
+198,Data Analyst,Remote,0,4.4,LangChain,Remote,Jul
+199,AI Developer,Pune,4,11.1,SQL,Hybrid,Feb
+200,Data Analyst,Pune,4,9.9,Prompt Engineering,Remote,Nov
